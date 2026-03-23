@@ -1,0 +1,13 @@
+buatkan issue.md, berisi planning untuk membuat ini :
+
+buat springboot project baru di folder ini
+
+gunakan dependency :
+- postgresql
+- lombok
+
+jangan terlalu low level / terlalu detail 
+
+cukup instruksikan secara high level
+
+nanti dokumen planningnya akan digunakan oleh programmer junior atau model yang lebih murah untuk di implementasikan
